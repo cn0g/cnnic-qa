@@ -1,0 +1,31 @@
+公开资料清单（2026-11-17 下载）
+
+说明：以下资料全部来自公开渠道，只用于学习与作品演示，不包含任何公司客户数据。
+用途：知识库问答（RAG）的原始资料。每份文件放在 data/raw/ 下。
+
+1. CNNIC-第57次中国互联网络发展状况统计报告-2026.pdf
+   发布：中国互联网络信息中心（CNNIC），2026-02
+   页数：83
+   链接：https://www.cnnic.org.cn/NMediaFile/2026/0304/MAIN1772588317069TUXN3827X8.pdf
+
+2. CNNIC-第56次中国互联网络发展状况统计报告-2025.pdf
+   发布：中国互联网络信息中心（CNNIC），2025-07
+   页数：78
+   链接：https://www.cnnic.org.cn/NMediaFile/2025/0730/MAIN1753846666507QEK67ZS9DH.pdf
+
+3. 数字中国发展报告-2025.pdf
+   发布：国家数据局，2026-05
+   页数：52
+   链接：https://sjzyj.ah.gov.cn/group3/M00/14/9D/wKg86monuSeAc3DIABGYp-HNC1A192.pdf
+
+4. CNNIC-生成式人工智能应用发展报告-2025.pdf
+   发布：中国互联网络信息中心（CNNIC），2025-10
+   页数：63
+   链接：https://www.cnnic.org.cn/NMediaFile/2025/1021/MAIN1761038973801E6DI0GFPDE.pdf
+
+5. CNNIC-从互联网大数据看中小企业发展-2025.pdf
+   发布：中国互联网络信息中心（CNNIC），2025-11
+   页数：38
+   链接：https://www.cnnic.org.cn/NMediaFile/2025/1120/MAIN17636205343381X4GYA31TD.pdf
+
+合计：5 份，314 页。

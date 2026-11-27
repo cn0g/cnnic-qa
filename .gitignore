@@ -1,0 +1,30 @@
+# 密钥：绝不进仓库
+.env
+*.env
+!.env.example
+
+# 虚拟环境
+.venv/
+venv/
+
+# Python 缓存
+__pycache__/
+*.pyc
+
+# 编辑器
+.idea/
+.vscode/
+
+# 原始 PDF 体积大，仓库保留抽取出的 txt 和 sources.txt
+data/raw/*.pdf
+
+# 向量库与本地运行数据，可由 chunks.jsonl 重建
+data/vector_db/
+data/local/
+
+# 部署产物与本地部署配置
+build/
+cloudbaserc.json
+
+# 日志
+*.log
